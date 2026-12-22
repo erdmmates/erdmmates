@@ -1,16 +1,58 @@
-## Hi there 👋
 
-<!--
-**erdmmates/erdmmates** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Erdem Ateş 👋
 
-Here are some ideas to get you started:
+### Associate Professor of Economics | Munzur University, Türkiye
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am an academic researcher specializing in international trade, geoeconomics, and applied econometrics, with a growing interest in data science and artificial intelligence.
+
+## 🔬 Research Interests
+
+- International Trade and Trade Policy
+- Geoeconomics and Strategic Trade Dependencies
+- Commercial Diplomacy
+- Regional and Spatial Economics
+- Applied Econometrics
+- Data Science and Artificial Intelligence
+
+## 💻 Tools & Technologies
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Stata](https://img.shields.io/badge/Stata-1A3E6F?style=flat-square)
+![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+
+## 📊 Current Research
+
+- International trade and commercial diplomacy
+- Strategic minerals and geoeconomic dependencies
+- Industrial relocation and regional development
+- Digitalization and international trade integration
+- Artificial intelligence and geoeconomic transformation
+
+## 🎓 Teaching & Educational Resources
+
+- International Trade
+- E-Commerce
+- Digitalization, Data Science and Artificial Intelligence
+
+### Featured Repository
+
+- [Machine Learning for Occupational Safety](https://github.com/erdmmates/machine-learning-for-occupational-safety) — Applied machine learning tutorials using Python, Google Colab, Logistic Regression, and Random Forest.
+
+## 🌐 Academic Projects
+
+- Principal Investigator, TÜBİTAK 3005 Research Project
+- Research on international trade, commercial diplomacy and economic development
+
+## 🎥 Educational Content
+
+I share tutorials on data science, artificial intelligence, and academic research methods.
+
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@drerdemates)
+
+---
+
+*Bridging economics, data science, and artificial intelligence.*
