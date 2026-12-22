@@ -1,7 +1,7 @@
 
 # Hi, I'm Erdem Ateş 👋
 
-### Associate Professor of Economics | Munzur University, Türkiye
+### ### Associate Professor of International Trade | Munzur University, Türkiye
 
 I am an academic researcher specializing in international trade, geoeconomics, and applied econometrics, with a growing interest in data science and artificial intelligence.
 
