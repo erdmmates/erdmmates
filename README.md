@@ -2,6 +2,11 @@
 # Hi, I'm Erdem Ateş 👋
 
 ### ### Associate Professor of International Trade | Munzur University, Türkiye
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=W-nvaEsAAAAJ&hl=tr)
+[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0000-0003-1459-9555)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/erdem-ate%C5%9F-7b931a199/)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@drerdemates)
+[![Website](https://img.shields.io/badge/Personal_Website-374151?style=flat-square&logo=googlechrome&logoColor=white)](https://sites.google.com/view/erdemates/ana-sayfa)
 
 I am an academic researcher specializing in international trade, geoeconomics, and applied econometrics, with a growing interest in data science and artificial intelligence.
 
